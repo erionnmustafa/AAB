@@ -1,1 +1,11 @@
+Projekti në Python
 
+
+Teknologjitë e përdorura
+Ky projekt është zhvilluar duke përdorur teknologjitë dhe mjetet e mëposhtme:
+- Gjuha programuese: Python
+- Korniza programuese (Framework): Django
+- Mjedisi i zhvillimit (IDE): Visual Studio Code (VS Code)
+
+Përshkrimi i projektit:
+Projekti është zhvilluar në gjuhën programuese Python, duke përdorur kornizën programuese Django për ndërtimin e aplikacionit. Për shkrimin, redaktimin dhe menaxhimin e kodit burimor është përdorur programi Visual Studio Code (VS Code).
